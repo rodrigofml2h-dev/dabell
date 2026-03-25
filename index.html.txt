@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cardápio Digital | Massas & Refeições</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5efe6;
+      color: #2c2c2c;
+    }
+    .hero {
+      background: linear-gradient(135deg, #8b1e1e, #b83333);
+      color: #fff;
+      padding: 28px 18px;
+      text-align: center;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 1rem;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+    h2 {
+      margin-top: 0;
+      color: #8b1e1e;
+      font-size: 1.5rem;
+    }
+    .subtitle {
+      margin-top: -6px;
+      margin-bottom: 16px;
+      color: #666;
+      font-size: 0.96rem;
+    }
+    .massa-lista {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .massa-item {
+      background: #f7f0ea;
+      border: 1px solid #ead9ca;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+    .item {
+      padding: 14px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .topo-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+      flex-wrap: wrap;
+    }
+    .nome {
+      font-weight: bold;
+      font-size: 1.07rem;
+    }
+    .preco {
+      color: #0b7a35;
+      font-weight: bold;
+      font-size: 1.05rem;
+    }
+    .desc {
+      margin-top: 6px;
+      color: #555;
+      line-height: 1.45;
+    }
+    .cta {
+      position: sticky;
+      bottom: 0;
+      background: rgba(245,239,230,0.96);
+      backdrop-filter: blur(4px);
+      padding: 14px 20px 20px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
+      background: #25d366;
+      color: #fff;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 1.05rem;
+      font-weight: bold;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+    .obs {
+      font-size: 0.9rem;
+      color: #666;
+      text-align: center;
+      margin-top: 10px;
+    }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 1.7rem; }
+      .card { padding: 16px; }
+      .topo-item { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>🍝 Massas & Refeições</h1>
+    <p>Cardápio digital para seus clientes visualizarem antes do pedido</p>
+  </section>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Massas</h2>
+      <p class="subtitle">Escolha sua massa e depois seu molho favorito.</p>
+      <div class="massa-lista">
+        <span class="massa-item">Fetuccine</span>
+        <span class="massa-item">Espaguete</span>
+        <span class="massa-item">Gravatinha</span>
+        <span class="massa-item">Penne</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Sabores e Molhos</h2>
+
+      <div class="item">
+        <div class="topo-item">
+          <span class="nome">Molho à Bolonhesa</span>
+          <span class="preco">R$ 28,00</span>
+        </div>
+        <div class="desc">Molho de tomate, carne moída e queijo parmesão.</div>
+      </div>
+
+      <div class="item">
+        <div class="topo-item">
+          <span class="nome">Molho 4 Queijos</span>
+          <span class="preco">R$ 28,00</span>
+        </div>
+        <div class="desc">Molho branco, mussarela, provolone, catupiry e queijo parmesão.</div>
+      </div>
+
+      <div class="item">
+        <div class="topo-item">
+          <span class="nome">Parisiense</span>
+          <span class="preco">R$ 28,00</span>
+        </div>
+        <div class="desc">Molho branco, presunto, champignon, ervilha e queijo parmesão.</div>
+      </div>
+
+      <div class="item">
+        <div class="topo-item">
+          <span class="nome">Camarão</span>
+          <span class="preco">R$ 35,00</span>
+        </div>
+        <div class="desc">Molho branco ou vermelho, camarão, brócolis e queijo parmesão.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Refeições</h2>
+
+      <div class="item"><div class="topo-item"><span class="nome">Almôndega com Purê ao Molho</span><span class="preco">R$ 22,00</span></div><div class="desc">Arroz, feijão, purê e salada.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Bife com Fritas</span><span class="preco">R$ 28,00</span></div><div class="desc">Arroz, feijão, farofa, fritas e salada.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Calabresa Acebolada</span><span class="preco">R$ 21,00</span></div><div class="desc">Acompanhamento: arroz, feijão, farofa, fritas e salada.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Carne Assada</span><span class="preco">R$ 29,00</span></div><div class="desc">Arroz, feijão, farofa e salada de maionese.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Churrasquinho Misto</span><span class="preco">R$ 23,00</span></div><div class="desc">Carne, frango e linguiça com arroz, feijão, farofa e salada verde.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Frango à Milanesa</span><span class="preco">R$ 23,00</span></div><div class="desc">Acompanhamento: arroz, feijão, farofa, fritas e salada.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Frango à Parmegiana</span><span class="preco">R$ 26,00</span></div><div class="desc">Acompanhamento: arroz, feijão, farofa e fritas.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Linguiça à Mineira com Couve</span><span class="preco">R$ 22,00</span></div><div class="desc">Arroz, feijão, farofa de ovos e couve.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Strogonoff de Camarão</span><span class="preco">R$ 35,00</span></div><div class="desc">Strogonoff, arroz e batata palha.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Strogonoff de Frango</span><span class="preco">R$ 20,00</span></div><div class="desc">Strogonoff, arroz e batata palha.</div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Bife à Milanesa</span><span class="preco">R$ 30,00</span></div><div class="desc">Arroz, feijão, farofa e fritas.</div></div>
+    </section>
+
+    <section class="card">
+      <h2>Bebidas</h2>
+      <div class="item"><div class="topo-item"><span class="nome">Refrigerante lata</span><span class="preco">R$ 6,50</span></div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Coca-Cola 2L</span><span class="preco">R$ 16,00</span></div></div>
+      <div class="item"><div class="topo-item"><span class="nome">Guaraná 2L</span><span class="preco">R$ 14,00</span></div></div>
+    </section>
+  </main>
+
+  <div class="cta">
+    <a class="btn" href="https://wa.me/5521970341334?text=Olá,%20quero%20fazer%20um%20pedido" target="_blank">Fazer pedido pelo WhatsApp</a>
+    <div class="obs">Ao clicar no botão, o cliente abre seu WhatsApp para enviar o pedido.</div>
+  </div>
+</body>
+</html>
